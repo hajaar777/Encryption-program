@@ -1,4 +1,4 @@
-# 🔐 Simple Encryption Program in Python  
+# 🔐 Simple Encryption Program in Python 
 
 This is a simple **Caesar Cipher** encryption and decryption program written in Python.  
 It shifts letters in a message by a certain number of positions to encrypt the text, and reverses the process to decrypt it.
